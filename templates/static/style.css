@@ -1,0 +1,37 @@
+/* General page styling */
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* Container */
+.container {
+    margin-top: 30px;
+}
+
+/* Heading */
+h1 {
+    color: #2c3e50;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+/* Video box styling */
+.video-box {
+    display: inline-block;
+    border: 4px solid #2c3e50;
+    border-radius: 8px;
+    background: #000;
+    padding: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Video feed itself */
+.video-box img {
+    border-radius: 6px;
+    max-width: 100%;
+    height: auto;
+}
